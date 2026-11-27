@@ -1,0 +1,83 @@
+{
+  "pool_odds": 16,
+  "cap_odds_in_order_X_Y": [
+    15,
+    8
+  ],
+  "report_limit": 3,
+  "prior": "independent fair signs",
+  "target": "(1+X)(1+Y)/4",
+  "loss": "squared",
+  "exact_enclosures": {
+    "one_visit": {
+      "risk_lower": "4727/40000",
+      "risk_witness": "2131003071698607/18031610870800000",
+      "moment_upper": "2773/2500",
+      "affine_slopes_X_Y": [
+        "9813/25000",
+        "13707/25000"
+      ],
+      "certificate_coverage": [
+        {
+          "first": "X",
+          "slabs": 604,
+          "boxes_checked": 0
+        },
+        {
+          "first": "Y",
+          "slabs": 22,
+          "boxes_checked": 0
+        }
+      ]
+    },
+    "output": {
+      "risk_lower": "189/1600",
+      "risk_witness": "2131003071698607/18031610870800000",
+      "moment_upper": "111/100",
+      "affine_slopes_X_Y": [
+        "9813/25000",
+        "9813/25000"
+      ],
+      "certificate_coverage": [
+        {
+          "first": "X",
+          "slabs": 314,
+          "boxes_checked": 16703
+        },
+        {
+          "first": "Y",
+          "slabs": 363,
+          "boxes_checked": 28814
+        }
+      ]
+    },
+    "audit": {
+      "risk_lower": "921/8000",
+      "risk_witness": "40236925/348879744",
+      "moment_upper": "579/500",
+      "affine_slopes_X_Y": [
+        "2223/5000",
+        "13/20"
+      ],
+      "certificate_coverage": [
+        {
+          "first": "X",
+          "slabs": 226,
+          "boxes_checked": 66434
+        },
+        {
+          "first": "Y",
+          "slabs": 117,
+          "boxes_checked": 10940
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "audit_over_output_risk_gap_lower": "24362369/8721993600",
+    "output_over_one_visit_risk_gap_interval": [
+      "0",
+      "1019037585357/18031610870800000"
+    ]
+  }
+}

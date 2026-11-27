@@ -1,0 +1,30 @@
+{
+  "normalized_witness_gain": "1799/3779520",
+  "normalized_witness_gain_decimal": 0.00047598636863940396,
+  "first_crossing_stress": [
+    {
+      "weak_report_odds": "11/10",
+      "pool_odds": "105",
+      "probability_of_nonzero_slack": "2581/3528",
+      "maximum_log_slack": "log(14641/10000)"
+    },
+    {
+      "weak_report_odds": "101/100",
+      "pool_odds": "105",
+      "probability_of_nonzero_slack": "241801/323208",
+      "maximum_log_slack": "log(104060401/100000000)"
+    },
+    {
+      "weak_report_odds": "1001/1000",
+      "pool_odds": "105",
+      "probability_of_nonzero_slack": "24018001/32032008",
+      "maximum_log_slack": "log(1004006004001/1000000000000)"
+    },
+    {
+      "weak_report_odds": "1",
+      "pool_odds": "105",
+      "probability_of_nonzero_slack": "0",
+      "maximum_log_slack": "log(1)"
+    }
+  ]
+}
